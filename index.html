@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Monthsary ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <nav>
+        <div class="logo">
+            ❤️ Our Story
+        </div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#story">Story</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reasons">Reasons</a></li>
+            <li><a href="#letter">Letter</a></li>
+            <li><a href="#surprise">Surprise</a></li>
+        </ul>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="home">
+        <div id="petals-transition">
+    🌸
+</div>
+
+    <div class="hearts">
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+</div>
+
+    <h1>Happy 5th Monthsary ❤️</h1>
+
+    <p>
+        Five months.<br>
+        Countless smiles.<br>
+        One beautiful story.
+    </p>
+
+    <span class="subtitle">
+        Made with love, just for you.
+    </span>
+<div class="love-counter">
+
+    <h3>💖 Together For</h3>
+
+    <div id="counter">
+        0 Days 0 Hours 0 Minutes 0 Seconds
+    </div>
+
+    <p class="counter-message">
+        Every second with you is my favorite memory. ❤️
+    </p>
+
+</div>
+    <br><br>
+
+    <button onclick="showMessage()">
+        Open Our Story
+    </button>
+
+    <div class="scroll">
+        ↓<br>
+        Scroll Down
+    </div>
+
+</section>
+    <!-- ================= STORY ================= -->
+
+    <section id="story">
+
+    <h2>Our Journey ❤️</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>❤️ Month 1</h3>
+            <p>We started getting to know each other and slowly became important to one another.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>❤️ Month 2</h3>
+            <p>We created more memories together and enjoyed every little moment.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>❤️ Month 3</h3>
+            <p>Every conversation, every laugh, and every day became more meaningful.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>❤️ Month 4</h3>
+            <p>We learned to understand, support, and appreciate each other even more.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>❤️ Month 5</h3>
+            <p>Five months later, I'm still choosing you every single day. ❤️</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ================= GALLERY ================= -->
+
+<section id="gallery">
+
+    <h2>Our Memories 📸</h2>
+
+    <p class="gallery-text">
+        Every picture reminds me how lucky I am to have you. ❤️
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo-card">
+            <img src="images/image1.jpg"
+     alt="Our First Picture"
+     onclick="openLightbox(this)">
+
+            <div class="caption">
+                📍 Our First Picture Together
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/image2.jpg"
+     alt="Favorite Memory"
+     onclick="openLightbox(this)">
+            <div class="caption">
+                💕 One of My Favorite Memories
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/image3.jpg"
+     alt="Special Day"
+     onclick="openLightbox(this)">
+
+            <div class="caption">
+                🌸 Every Moment With You Is Special
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ================= LETTER ================= -->
+
+<section id="letter">
+
+    <h2>A Letter For You 💌</h2>
+
+    <p class="letter-intro">
+        I wrote something special just for you...
+    </p>
+
+    <div class="envelope" onclick="openLetter()">
+
+        <div class="envelope-front">
+            💌
+            <p>Click to Open</p>
+        </div>
+
+        <div class="letter-content" id="letterContent">
+
+            <h3>For my babyy ❤️</h3>
+
+            <p>
+                Happy 5th Monthsary! ❤️
+                <br><br>
+
+                Thank you for staying by my side through these wonderful five months.
+                Every laugh, every conversation, every memory we've shared has become a part of my happiest moments.
+
+                <br><br>
+
+                Thank you for your love, patience, and understanding. You make ordinary days feel extraordinary.
+
+                <br><br>
+
+                No matter what happens, I'll continue choosing you every single day.
+
+                <br><br>
+
+                I love you so much.
+                Happy 5th Monthsary. 🌸❤️
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+   <!-- ================= GRAND FINALE ================= -->
+
+<section id="surprise">
+
+    <h2>One Last Surprise... ❤️</h2>
+
+    <button class="final-btn" onclick="grandFinale()">
+        🎁 Open My Final Surprise
+    </button>
+
+</section>
+
+<!-- FINAL OVERLAY -->
+
+<div id="finale">
+
+    <div class="final-card">
+
+        <div class="big-heart">❤️</div>
+
+        <h1 id="typewriter"></h1>
+
+        <p id="finalMessage"></p>
+
+        <div id="question" style="display:none;">
+
+            <h2>Will you continue making more memories with me? 🥺❤️</h2>
+
+            <div class="choice-buttons">
+
+                <button onclick="yesAnswer()">
+                    YES ❤️
+                </button>
+
+                <button onclick="yesAnswer()">
+                    YES OF COURSE ❤️
+                </button>
+
+            </div>
+
+        </div>
+
+        <div id="ending" style="display:none;">
+
+           <h2>YAYYYYY!! 🥹❤️</h2>
+
+<p>
+
+Loading our future...
+
+<br><br>
+
+██████░░░░ 60%
+
+<br><br>
+
+██████████ 100%
+
+<br><br>
+
+✅ Future Successfully Loaded ❤️
+
+<br><br>
+
+Searching for someone better...
+
+<br><br>
+
+Scanning...
+
+<br>
+
+Scanning...
+
+<br>
+
+Scanning...
+
+<br><br>
+
+❌ No results found.
+
+<br><br>
+
+You're still my favorite person.
+
+<br><br>
+
+Let's continue making countless memories together.
+
+<br><br>
+
+Happy 5th Monthsary ❤️
+
+<br><br>
+
+The End?
+
+<br>
+
+No...
+
+<br><br>
+
+This is only Chapter One. 🌸
+
+<br><br>
+
+<strong>Forever Yours,</strong>
+
+<br>
+
+<span class="signature">
+
+Franchezka ❤️
+
+</span>
+
+</p>
+
+<!-- GRAND FINALE -->
+
+<div id="finale">
+
+    <div class="finale-card">
+
+        <h1>❤️ Happy 5th Monthsary ❤️</h1>
+
+        <p>
+
+            Thank you for every smile.
+
+            <br><br>
+
+            Thank you for every laugh.
+
+            <br><br>
+
+            Thank you for choosing me every single day.
+
+            <br><br>
+
+            No matter what happens...
+
+            <br>
+
+            I'll always choose you too.
+
+            <br><br>
+
+            I love you so much.
+
+            <br>
+
+            Happy 5th Monthsary, Babyy. 🌸❤️
+
+        </p>
+
+    </div>
+
+</div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <!-- CONFETTI -->
+<div id="confetti"></div>
+    <!-- ================= MUSIC PLAYER ================= -->
+
+<div class="music-player">
+
+    <button id="musicBtn" onclick="toggleMusic()">
+        🎵 Play "Best Part"
+    </button>
+
+</div>
+
+<audio id="bestPart" loop>
+
+    <source src="music/best-part.mp3" type="audio/mpeg">
+
+</audio>
+
+</body>
+<!-- ================= LIGHTBOX ================= -->
+
+<div id="lightbox" onclick="closeLightbox()">
+
+    <span class="close-btn">&times;</span>
+
+    <img id="lightbox-img">
+
+</div>
+<div id="fadeScreen">
+
+    <div class="fade-content">
+
+        <h1>The End?</h1>
+
+        <h2>No...</h2>
+
+        <h3>This is only Chapter Five ❤️</h3>
+
+        <p>See you on our 6th Monthsary.</p>
+
+    </div>
+
+</div>
+</html>
+<h3 style="margin-top:30px;color:#E75480;">
+
+Relationship Status
+
+<br><br>
+
+██████████████
+
+100%
+
+<br><br>
+
+❤️ Stable ❤️
+
+</h3>
+<h3 style="margin-top:30px;color:#E75480;">
+
+Error 404
+
+<br>
+
+Reasons to Leave You
+
+<br><br>
+
+Not Found ❤️
+
+</h3>
